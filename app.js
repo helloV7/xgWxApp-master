@@ -2,9 +2,9 @@
 
 App({
   //全局变量
+  // NOTE: AppSecret 严禁保存在小程序前端，jscode2session 应由后端接口完成
   golbalId: {
     appid: 'YOUR_WECHAT_MINIPROGRAM_APPID',
-    // appid:'YOUR_WECHAT_MINIPROGRAM_APPID',
     secret: 'YOUR_WECHAT_MINIPROGRAM_SECRET'
   },
   onLaunch: function () {
